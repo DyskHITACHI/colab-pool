@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "colab-pool"
+version = "0.2.0"
+description = "Multi-account failover router, cooldown engine, session ownership manager, and headless Blender GPU pipeline for google-colab-cli."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "DyskHITACHI" }]
+keywords = ["google-colab", "gpu", "failover", "cli", "blender", "mlops"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+  "Topic :: System :: Distributed Computing",
+]
+
+[project.scripts]
+colab-pool = "colab_pool.router:main"
+blender-colab = "colab_pool.blender:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
