@@ -25,6 +25,11 @@ classifiers = [
   "Topic :: System :: Distributed Computing",
 ]
 
+[project.urls]
+Homepage = "https://github.com/DyskHITACHI/colab-pool"
+Repository = "https://github.com/DyskHITACHI/colab-pool"
+Issues = "https://github.com/DyskHITACHI/colab-pool/issues"
+
 [project.scripts]
 colab-pool = "colab_pool.router:main"
 blender-colab = "colab_pool.blender:main"
