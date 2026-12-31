@@ -4,6 +4,18 @@
 
 Sprawdź, do którego profilu Colab należy sesja. Kolejne polecenia trafiają do właściwego konta, a program zapisuje, kiedy dany profil jest niedostępny.
 
+**Stale rozwijam ten projekt.** [Napisz do mnie na GitHubie](https://github.com/DyskHITACHI/colab-pool/issues/new?template=help.md) po polsku lub angielsku. Podaj wersję, kroki i oczekiwany wynik. Usuń z logów klucze, adresy i dane osobowe. [Luki bezpieczeństwa zgłoś prywatnie](https://github.com/DyskHITACHI/colab-pool/security/advisories/new).
+
+## Jak wykorzystać projekt
+
+Zacznij od `colab-pool list`. Po uruchomieniu zadania sprawdź jego profil przez `colab-pool sessions-map`. To może pomóc zespołowi znaleźć przerwane zadanie przed ponownym uruchomieniem. Korzystaj z uprawnionych kont zgodnie z limitami usługi.
+
+| Problem | Co sprawdzić |
+| --- | --- |
+| Brak profilu | Sprawdź COLAB_ACCOUNTS_DIR oraz logowanie w źródłowym CLI. |
+| Zadanie czeka | Uruchom `colab-pool cooldowns` i sprawdź przyczynę przed ponowieniem. |
+| Błędny program CLI | Wskaż w COLAB_BIN pełną ścieżkę do oryginalnego programu Colab. |
+
 ## Funkcje
 
 - Izolowane profile w `~/.colab-accounts/<profile>/` (`chmod 0700`, atomowy zapis JSON `0600`).

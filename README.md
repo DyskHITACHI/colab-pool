@@ -8,6 +8,18 @@
 
 Keep track of which Colab profile owns each session. The CLI routes follow-up commands to the right account and records when a profile is unavailable.
 
+**I’m actively developing this project.** [Send me a question, bug report or idea](https://github.com/DyskHITACHI/colab-pool/issues/new?template=help.md) in English or Polish. Include the version, steps and expected result. Remove keys, addresses and personal details. [Report vulnerabilities privately](https://github.com/DyskHITACHI/colab-pool/security/advisories/new).
+
+## What you can do
+
+Start with `colab-pool list`. After launching a job, use `colab-pool sessions-map` to see which profile owns it. This can help a small research team trace a failed job before scheduling another run. Use only authorized accounts and respect service limits.
+
+| Problem | What to check |
+| --- | --- |
+| Profile missing | Check COLAB_ACCOUNTS_DIR and sign in through the underlying CLI. |
+| Job waiting | Run `colab-pool cooldowns` and check the reason before retrying. |
+| Wrong CLI executable | Set COLAB_BIN to the full path of the original Colab executable. |
+
 ## Why `colab-pool`?
 
 Long headless GPU workloads (training, rendering, video encoding, CAD/FEA scripts) often fail on transient backend unavailability, exhausted quotas, or expired OAuth tokens. `colab-pool` wraps `google-colab-cli` with:
