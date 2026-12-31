@@ -1,8 +1,8 @@
 # colab-pool
 
-Bezzależnościowy router **failover dla wielu kont**, silnik **cooldown**, routing właściciela sesji (`sessions.json`) oraz potok headless **Blender Cycles GPU** dla [`google-colab-cli`](https://github.com/googlecolab/colab-cli).
+[English](README.md) · **Polski**
 
-> **Język:** [English (README.md)](README.md) | Polski
+Sprawdź, do którego profilu Colab należy sesja. Kolejne polecenia trafiają do właściwego konta, a program zapisuje, kiedy dany profil jest niedostępny.
 
 ## Funkcje
 

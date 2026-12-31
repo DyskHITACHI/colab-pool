@@ -1,12 +1,12 @@
 # colab-pool
 
+**English** · [Polski](README.pl.md)
+
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22C55E.svg)](LICENSE)
 [![CI](https://github.com/DyskHITACHI/colab-pool/actions/workflows/ci.yml/badge.svg)](https://github.com/DyskHITACHI/colab-pool/actions/workflows/ci.yml)
 
-**Zero-dependency multi-account failover router, cooldown engine, session-ownership tracker, and headless Blender GPU render pipeline** for [`google-colab-cli`](https://github.com/googlecolab/colab-cli).
-
-> **Language:** English | [Polski (README.pl.md)](README.pl.md)
+Keep track of which Colab profile owns each session. The CLI routes follow-up commands to the right account and records when a profile is unavailable.
 
 ## Why `colab-pool`?
 
